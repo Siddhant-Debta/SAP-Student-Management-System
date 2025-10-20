@@ -33,5 +33,4 @@ This project demonstrates integration between a user-friendly frontend (`Streaml
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/sap-student-management-system.git
-cd sap-student-management-system
+git clone :- https://github.com/Siddhant-Debta/SAP-Student-Management-System.git
